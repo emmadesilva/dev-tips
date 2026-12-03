@@ -25,6 +25,7 @@
 use Hyde\Facades\Author;
 use Hyde\Facades\Features;
 use Hyde\Facades\Meta;
+use Hyde\Framework\Features\Navigation\NavItem;
 
 return [
 
@@ -351,6 +352,7 @@ return [
         // See the documentation link above for more information.
         'custom' => [
             // NavItem::forLink('https://github.com/hydephp/hyde', 'GitHub', 200),
+            NavItem::forLink('https://x.com/EmmaDSCodes', 'Twitter/X', 999),
         ],
 
         // How should pages in subdirectories be displayed in the menu?
